@@ -6,7 +6,7 @@ read it and use the packages. Who can push to it can publish.
 > **Everything published here is public, and stays public.** A version cannot be taken back, because
 > other people may already have a copy. Do not publish a package that has to stay private.
 
-There is no web server. The address `packages.auris.knoxpo.com` below only names the registry, and
+There is no web server. The address `pkg.auris.knoxpo.com` below only names the registry, and
 nothing answers there yet. It goes into the `Cargo.lock` of every project that uses a package from
 here, so it must not change.
 
@@ -18,10 +18,10 @@ here, so it must not change.
 
 ```toml
 [registries.auris-private]
-index = "sparse+https://packages.auris.knoxpo.com/index/"
+index = "sparse+https://pkg.auris.knoxpo.com/index/"
 
 [source.auris-private]
-registry = "sparse+https://packages.auris.knoxpo.com/index/"
+registry = "sparse+https://pkg.auris.knoxpo.com/index/"
 replace-with = "checkout"
 
 [source.checkout]
